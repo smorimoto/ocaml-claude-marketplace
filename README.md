@@ -56,6 +56,9 @@ Or add the repository to the `plugins` array in `opencode.json(c)`:
 
 Skills and commands are the files under `plugins/ocaml-dev`. The OpenCode
 plugin in `.opencode/plugins/ocaml-dev.js` registers them with OpenCode.
+To avoid collisions with other skills and commands, OpenCode namespaces
+them: commands are `/ocaml-dev/<command>` (for example `/ocaml-dev/tidy`)
+and skills have IDs such as `ocaml-dev-ocaml` and `ocaml-dev-eio`.
 `.lsp.json` is the LSP configuration for Claude Code and Grok Build;
 OpenCode V2 does not run LSP servers.
 

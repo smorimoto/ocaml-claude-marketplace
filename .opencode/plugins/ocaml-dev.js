@@ -49,9 +49,10 @@ function loadSkills() {
     if (!fs.existsSync(skillPath)) continue;
 
     const { data, body } = parseFrontmatter(fs.readFileSync(skillPath, "utf8"));
+    const name = data.name || entry.name;
     skills.push({
-      id: entry.name,
-      name: data.name || entry.name,
+      id: `ocaml-dev-${entry.name}`,
+      name: `ocaml-dev: ${name}`,
       ...(data.description ? { description: data.description } : {}),
       path: skillPath,
       content: body,
@@ -119,7 +120,7 @@ function loadCommands(ctx) {
     const template = body.trim();
 
     commands.push({
-      name,
+      name: `ocaml-dev/${name}`,
       ...(data.description ? { description: data.description } : {}),
       execute: async ({ sessionID, prompt, delivery }) => {
         const rawArguments = typeof prompt?.text === "string" ? prompt.text : "";
