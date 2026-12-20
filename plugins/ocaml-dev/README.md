@@ -1,7 +1,7 @@
 # OCaml Development Plugin
 
-Comprehensive OCaml development toolkit for Claude Code, Codex, and
-Grok Build. Installation is in the [repository README](../../README.md).
+Comprehensive OCaml development toolkit for Claude Code, Codex, Grok Build,
+and OpenCode. Installation is in the [repository README](../../README.md).
 
 ## Features
 

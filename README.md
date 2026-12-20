@@ -1,7 +1,7 @@
 # OCaml Claude Marketplace
 
-Plugins for OCaml development in Claude Code, Codex, and Grok Build,
-based initially on the experiences in
+Plugins for OCaml development in Claude Code, Codex, Grok Build, and
+OpenCode, based initially on the experiences in
 <https://anil.recoil.org/notes/2025-aoah>
 
 ## Installation
@@ -38,8 +38,26 @@ Grok Build also loads this repository as a marketplace from
 `.cursor-plugin/marketplace.json`. Install `ocaml-dev` from that
 marketplace.
 
-Skills and commands are the files under `plugins/ocaml-dev`. `.lsp.json`
-is the LSP configuration for Claude Code and Grok Build.
+### OpenCode
+
+OpenCode V2 installs this repository as a plugin from Git:
+
+```
+opencode plugin add github:avsm/ocaml-claude-marketplace
+```
+
+Or add the repository to the `plugins` array in `opencode.json(c)`:
+
+```json
+{
+  "plugins": ["github:avsm/ocaml-claude-marketplace"]
+}
+```
+
+Skills and commands are the files under `plugins/ocaml-dev`. The OpenCode
+plugin in `.opencode/plugins/ocaml-dev.js` registers them with OpenCode.
+`.lsp.json` is the LSP configuration for Claude Code and Grok Build;
+OpenCode V2 does not run LSP servers.
 
 ## Available Plugins
 

@@ -1,0 +1,13 @@
+{
+  "name": "ocaml-claude-marketplace",
+  "version": "1.6.0",
+  "description": "OCaml development plugins for Claude Code, Codex, Grok Build, and OpenCode",
+  "type": "module",
+  "main": ".opencode/plugins/ocaml-dev.js",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/avsm/ocaml-claude-marketplace.git"
+  },
+  "keywords": ["ocaml", "dune", "opam", "opencode"]
+}
